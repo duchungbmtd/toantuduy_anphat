@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>An Phát | Trung Tâm Toán Tư Duy</title>
+  <meta name="description" content="Trung tâm toán tư duy An Phát – nơi trẻ yêu thích toán học! Dạy từ Mẫu giáo đến Lớp 9. Đội ngũ 5 cô giáo giàu kinh nghiệm.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;500;600;700;800&family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Floating math symbols decoration -->
+  <div class="math-symbols" aria-hidden="true">
+    <span>+</span><span>÷</span><span>×</span><span>=</span>
+    <span>π</span><span>∑</span><span>²</span><span>√</span>
+    <span>∞</span><span>3</span><span>7</span><span>%</span>
+  </div>
+
+  <!-- Sticky CTA bar -->
+  <div class="sticky-cta" id="sticky-cta">
+    <p>🎉 <strong>Học thử MIỄN PHÍ</strong> buổi đầu tiên! Đăng ký ngay hôm nay.</p>
+    <a href="#register" class="btn btn-cta-sticky">Đăng Ký Ngay ✨</a>
+  </div>
+
+  <!-- Navbar -->
+  <nav class="navbar" id="navbar">
+    <div class="container nav-content">
+      <a href="#" class="logo">
+        <div class="logo-bubble">🧠</div>
+        <span>An<span class="logo-accent">Phát</span></span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#about">Về Chúng Tôi</a></li>
+        <li><a href="#teachers">Giáo Viên</a></li>
+        <li><a href="#programs">Chương Trình</a></li>
+        <li><a href="#testimonials">Phụ Huynh Nói Gì</a></li>
+      </ul>
+      <div class="nav-actions">
+        <a href="#register" class="btn btn-nav-cta">Đăng Ký Học Thử 🚀</a>
+        <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+    <div class="mobile-menu" id="mobile-menu">
+      <ul class="mobile-nav-links">
+        <li><a href="#about">Về Chúng Tôi</a></li>
+        <li><a href="#teachers">Giáo Viên</a></li>
+        <li><a href="#programs">Chương Trình</a></li>
+        <li><a href="#testimonials">Phụ Huynh Nói Gì</a></li>
+      </ul>
+      <a href="#register" class="btn btn-primary mobile-cta">🚀 Đăng Ký Học Thử Ngay</a>
+    </div>
+  </nav>
+
+  <main>
+    <!-- ===== HERO ===== -->
+    <section id="home" class="hero">
+      <div class="hero-deco">
+        <div class="deco-circle c1"></div>
+        <div class="deco-circle c2"></div>
+        <div class="deco-circle c3"></div>
+        <div class="deco-star s1">⭐</div>
+        <div class="deco-star s2">✨</div>
+        <div class="deco-star s3">💫</div>
+      </div>
+      <div class="container">
+        <div class="hero-layout">
+          <div class="hero-text">
+            <div class="hero-tag">🎓 Dành cho trẻ từ Mẫu giáo → Lớp 9</div>
+            <h1 class="hero-title">
+              Con Bạn Sẽ
+              <span class="highlight-wrap">
+                <span class="highlight">Yêu Toán</span>
+                <svg class="underline-svg" viewBox="0 0 300 18" preserveAspectRatio="none"><path d="M5,14 Q75,3 150,14 Q225,25 295,10" stroke="currentColor" stroke-width="5" fill="none" stroke-linecap="round"/></svg>
+              </span>
+              <br>Ngay Từ Buổi Đầu! 🎉
+            </h1>
+            <p class="hero-sub">Trung tâm <strong>An Phát</strong> biến những con số khô khan thành trò chơi tư duy hấp dẫn. 5 cô giáo tận tâm, phương pháp độc đáo – con tự tin, ba mẹ an tâm!</p>
+            
+            <div class="hero-proof">
+              <div class="proof-item">
+                <div class="proof-num">500<span>+</span></div>
+                <div class="proof-label">Học viên<br>yêu thích</div>
+              </div>
+              <div class="proof-divider"></div>
+              <div class="proof-item">
+                <div class="proof-num">5<span>⭐</span></div>
+                <div class="proof-label">Đánh giá<br>trung bình</div>
+              </div>
+              <div class="proof-divider"></div>
+              <div class="proof-item">
+                <div class="proof-num">5<span>+</span></div>
+                <div class="proof-label">Năm<br>hoạt động</div>
+              </div>
+            </div>
+
+            <div class="hero-actions">
+              <a href="#register" class="btn btn-hero-primary">
+                <span>🎁 Học Thử Miễn Phí Ngay</span>
+              </a>
+              <a href="#programs" class="btn btn-hero-ghost">Xem chương trình →</a>
+            </div>
+
+            <div class="hero-trust">
+              <div class="trust-avatars">
+                <img src="https://i.pravatar.cc/32?img=1" alt="p1">
+                <img src="https://i.pravatar.cc/32?img=5" alt="p2">
+                <img src="https://i.pravatar.cc/32?img=9" alt="p3">
+                <img src="https://i.pravatar.cc/32?img=12" alt="p4">
+              </div>
+              <p>Hơn <strong>500+ phụ huynh</strong> đã tin tưởng An Phát 💛</p>
+            </div>
+          </div>
+
+          <div class="hero-visual">
+            <div class="hero-img-wrap">
+              <div class="img-glow"></div>
+              <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Bé học toán vui vẻ" class="hero-img">
+              <div class="pill pill-1">🧮 Tính toán siêu nhanh!</div>
+              <div class="pill pill-2">🏆 HSG cấp huyện</div>
+              <div class="card-badge">
+                <div class="cb-icon">🎯</div>
+                <div>
+                  <div class="cb-label">Tư duy logic</div>
+                  <div class="cb-sub">Phát triển não bộ toàn diện</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== WHY ANPHAT ===== -->
+    <section class="why section-padding">
+      <div class="container">
+        <div class="section-head">
+          <div class="chip">✨ Tại Sao Chọn An Phát?</div>
+          <h2 class="section-title">Chúng Tôi <span class="text-orange">Khác Biệt</span> Như Thế Nào?</h2>
+        </div>
+        <div class="why-grid">
+          <div class="why-card" style="--c:#FFF7ED;--cb:#F97316">
+            <div class="wc-emoji">🎮</div>
+            <h3>Học Qua Trò Chơi</h3>
+            <p>Mỗi buổi học là một cuộc phiêu lưu toán học, trẻ học mà không nhận ra mình đang học!</p>
+          </div>
+          <div class="why-card" style="--c:#F0FDF4;--cb:#22C55E">
+            <div class="wc-emoji">🧠</div>
+            <h3>Phát Triển Tư Duy</h3>
+            <p>Rèn luyện não bộ toàn diện: logic, sáng tạo, và khả năng giải quyết vấn đề.</p>
+          </div>
+          <div class="why-card" style="--c:#EFF6FF;--cb:#3B82F6">
+            <div class="wc-emoji">📈</div>
+            <h3>Lộ Trình Rõ Ràng</h3>
+            <p>Từ Mẫu giáo đến Lớp 9, mỗi cấp độ được thiết kế xuyên suốt và khoa học.</p>
+          </div>
+          <div class="why-card" style="--c:#FDF4FF;--cb:#A855F7">
+            <div class="wc-emoji">❤️</div>
+            <h3>Cô Giáo Tận Tâm</h3>
+            <p>5 cô giáo sáng lập đều có bề dày kinh nghiệm và thực sự yêu trẻ con.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== ABOUT ===== -->
+    <section id="about" class="about section-padding">
+      <div class="container">
+        <div class="about-layout">
+          <div class="about-visual">
+            <div class="about-img-frame">
+              <img src="https://images.unsplash.com/photo-1577896851231-70ef18881754?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Lớp học An Phát">
+              <div class="af-sticker sticker-1">🌟 Học vui mỗi ngày!</div>
+              <div class="af-sticker sticker-2">📚 5+ năm kinh nghiệm</div>
+            </div>
+          </div>
+          <div class="about-content">
+            <div class="chip">🏫 Về An Phát</div>
+            <h2 class="section-title">Nơi Toán Học Trở<br>Thành <span class="text-orange">Niềm Vui!</span></h2>
+            <p class="about-desc">Trung tâm <strong>An Phát</strong> được thành lập bởi 5 cô giáo đam mê giáo dục, với một mục tiêu chung: giúp mỗi đứa trẻ yêu thích môn Toán và phát triển tư duy một cách tự nhiên, vui vẻ.</p>
+            <div class="about-features">
+              <div class="af-row">
+                <div class="af-icon">✅</div>
+                <div>
+                  <strong>Phương pháp Toán tư duy & Soroban</strong>
+                  <p>Tính toán nhanh, chính xác và hứng thú</p>
+                </div>
+              </div>
+              <div class="af-row">
+                <div class="af-icon">✅</div>
+                <div>
+                  <strong>Lớp học nhỏ, chú ý từng em</strong>
+                  <p>Tối đa 8–10 học sinh / lớp để cô kèm sát</p>
+                </div>
+              </div>
+              <div class="af-row">
+                <div class="af-icon">✅</div>
+                <div>
+                  <strong>Báo cáo tiến độ định kỳ cho phụ huynh</strong>
+                  <p>Ba mẹ luôn biết con đang tiến bộ thế nào</p>
+                </div>
+              </div>
+            </div>
+            <a href="#register" class="btn btn-primary">🎁 Đăng Ký Học Thử Ngay</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== TEACHERS ===== -->
+    <section id="teachers" class="teachers section-padding">
+      <div class="container">
+        <div class="section-head">
+          <div class="chip">👩‍🏫 Đội Ngũ Giáo Viên</div>
+          <h2 class="section-title">5 Cô Sáng Lập <span class="text-orange">Tận Tâm & Yêu Nghề</span></h2>
+          <p class="section-sub">Mỗi cô giáo là một chuyên gia, một người bạn đồng hành của trẻ trên hành trình chinh phục toán học.</p>
+        </div>
+        <div class="teachers-track">
+          <div class="teacher-card">
+            <div class="tc-photo">
+              <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" alt="Cô Nữ">
+              <div class="tc-yoe">15 năm</div>
+            </div>
+            <div class="tc-info">
+              <h4>Cô Nữ</h4>
+              <p class="tc-title">Giám Đốc & Trưởng Chuyên Môn</p>
+              <p class="tc-bio">Chuyên gia thiết kế lộ trình toán học từ mầm non đến THCS. "Mỗi đứa trẻ đều có thể giỏi Toán nếu được dạy đúng cách."</p>
+              <div class="tc-tags"><span>Tư duy logic</span><span>Soroban</span></div>
+            </div>
+          </div>
+          <div class="teacher-card">
+            <div class="tc-photo">
+              <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" alt="Cô Thảo">
+              <div class="tc-yoe">12 năm</div>
+            </div>
+            <div class="tc-info">
+              <h4>Cô Thảo</h4>
+              <p class="tc-title">Trưởng Khối Mầm Non & Tiểu Học</p>
+              <p class="tc-bio">Chuyên gia kích thích tư duy sớm cho trẻ nhỏ qua trò chơi và hình ảnh màu sắc sinh động.</p>
+              <div class="tc-tags"><span>Mầm non</span><span>Tiểu học</span></div>
+            </div>
+          </div>
+          <div class="teacher-card">
+            <div class="tc-photo">
+              <img src="https://images.unsplash.com/photo-1551836022-d5d88e9218df?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" alt="Cô Duyên">
+              <div class="tc-yoe">10 năm</div>
+            </div>
+            <div class="tc-info">
+              <h4>Cô Duyên</h4>
+              <p class="tc-title">Chuyên Gia Toán Tư Duy</p>
+              <p class="tc-bio">Tác giả nhiều bộ tài liệu luyện tư duy toán học được các trung tâm trên toàn quốc sử dụng.</p>
+              <div class="tc-tags"><span>Toán tư duy</span><span>Tài liệu</span></div>
+            </div>
+          </div>
+          <div class="teacher-card">
+            <div class="tc-photo">
+              <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" alt="Cô Linh">
+              <div class="tc-yoe">8 năm</div>
+            </div>
+            <div class="tc-info">
+              <h4>Cô Linh</h4>
+              <p class="tc-title">Toán Cấp 2 Chuyên Sâu</p>
+              <p class="tc-bio">Nhiều học sinh đạt giải HSG huyện và tỉnh. Cô nổi tiếng với phương pháp giải đề sáng tạo.</p>
+              <div class="tc-tags"><span>HSG</span><span>Tuyển sinh 10</span></div>
+            </div>
+          </div>
+          <div class="teacher-card">
+            <div class="tc-photo">
+              <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" alt="Cô Thảo">
+              <div class="tc-yoe">10 năm</div>
+            </div>
+            <div class="tc-info">
+              <h4>Cô Thảo</h4>
+              <p class="tc-title">Chuyên Gia Tâm Lý Học Đường</p>
+              <p class="tc-bio">Chuyên giúp trẻ vượt qua nỗi sợ Toán học và xây dựng sự tự tin từ bên trong.</p>
+              <div class="tc-tags"><span>Tâm lý</span><span>Tự tin</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== PROGRAMS ===== -->
+    <section id="programs" class="programs section-padding">
+      <div class="container">
+        <div class="section-head">
+          <div class="chip">📚 Chương Trình Học</div>
+          <h2 class="section-title">Phù Hợp Mọi <span class="text-orange">Độ Tuổi</span></h2>
+          <p class="section-sub">Chương trình được thiết kế riêng biệt, bám sát từng giai đoạn phát triển của trẻ.</p>
+        </div>
+        <div class="programs-grid">
+          <div class="prog-card" data-color="orange">
+            <div class="prog-header">
+              <div class="prog-emoji">🌱</div>
+              <div class="prog-age-badge">4 – 6 Tuổi</div>
+            </div>
+            <h3>Mầm Non <span>Khám Phá</span></h3>
+            <p class="prog-desc">Làm quen với số, hình và màu sắc qua các trò chơi tương tác thú vị. Bé học mà không hay!</p>
+            <ul>
+              <li>🔢 Nhận biết số và đếm đến 100</li>
+              <li>🔷 Hình học và màu sắc vui</li>
+              <li>🧮 Bàn tính Soroban cơ bản</li>
+            </ul>
+            <a href="#register" class="btn prog-btn">Đăng ký ngay →</a>
+          </div>
+
+          <div class="prog-card featured" data-color="purple">
+            <div class="prog-popular">⭐ Được yêu thích nhất</div>
+            <div class="prog-header">
+              <div class="prog-emoji">🚀</div>
+              <div class="prog-age-badge">Lớp 1 – Lớp 5</div>
+            </div>
+            <h3>Tiểu Học <span>Phát Triển</span></h3>
+            <p class="prog-desc">Tính toán siêu nhanh, tư duy logic vững chắc. Con tiến bộ vượt bậc, ba mẹ tự hào!</p>
+            <ul>
+              <li>⚡ Tính nhẩm siêu tốc Soroban</li>
+              <li>🧩 Tư duy logic & Toán đố</li>
+              <li>📏 Bám sát chương trình nhà trường</li>
+            </ul>
+            <a href="#register" class="btn prog-btn-primary">🎁 Học Thử Miễn Phí</a>
+          </div>
+
+          <div class="prog-card" data-color="blue">
+            <div class="prog-header">
+              <div class="prog-emoji">🏆</div>
+              <div class="prog-age-badge">Lớp 6 – Lớp 9</div>
+            </div>
+            <h3>THCS <span>Chinh Phục</span></h3>
+            <p class="prog-desc">Nắm vững Đại số, Hình học. Thi HSG, vào lớp 10 trường tốt – không còn là ước mơ!</p>
+            <ul>
+              <li>📐 Đại số & Hình học nâng cao</li>
+              <li>🎯 Luyện đề thi HSG chuyên sâu</li>
+              <li>🏫 Chinh phục tuyển sinh lớp 10</li>
+            </ul>
+            <a href="#register" class="btn prog-btn">Đăng ký ngay →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== TESTIMONIALS ===== -->
+    <section id="testimonials" class="testimonials section-padding">
+      <div class="container">
+        <div class="section-head">
+          <div class="chip">💬 Phụ Huynh Nói Gì</div>
+          <h2 class="section-title">Hàng Trăm Phụ Huynh <span class="text-orange">Đã Tin Tưởng</span></h2>
+        </div>
+        <div class="testimonials-grid">
+          <div class="testi-card">
+            <div class="stars">⭐⭐⭐⭐⭐</div>
+            <p>"Con tôi trước đây rất sợ Toán, nhưng chỉ sau 2 tháng học ở An Phát, con đã yêu thích và chủ động làm bài tập!"</p>
+            <div class="testi-author">
+              <img src="https://i.pravatar.cc/40?img=47" alt="Chị Lan">
+              <div><strong>Chị Lan</strong><span>Phụ huynh bé lớp 3</span></div>
+            </div>
+          </div>
+          <div class="testi-card featured-testi">
+            <div class="stars">⭐⭐⭐⭐⭐</div>
+            <p>"Cô Nữ và các cô dạy rất tận tình. Con tôi đạt giải nhì HSG cấp huyện sau 1 năm học. Cực kỳ ấn tượng!"</p>
+            <div class="testi-author">
+              <img src="https://i.pravatar.cc/40?img=32" alt="Anh Hùng">
+              <div><strong>Anh Hùng</strong><span>Phụ huynh bé lớp 5</span></div>
+            </div>
+          </div>
+          <div class="testi-card">
+            <div class="stars">⭐⭐⭐⭐⭐</div>
+            <p>"Lớp học nhỏ nên cô để ý từng bé rất kỹ. Con về nhà còn xin ba mẹ ra bài Toán để giải thêm – điều tôi không ngờ tới!"</p>
+            <div class="testi-author">
+              <img src="https://i.pravatar.cc/40?img=20" alt="Chị Hoa">
+              <div><strong>Chị Hoa</strong><span>Phụ huynh bé lớp 1</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== REGISTER FORM ===== -->
+    <section id="register" class="register-section">
+      <div class="register-bg-shapes" aria-hidden="true">
+        <div class="rs-circle rc1"></div>
+        <div class="rs-circle rc2"></div>
+        <span class="rs-emoji re1">🌟</span>
+        <span class="rs-emoji re2">🎉</span>
+        <span class="rs-emoji re3">📐</span>
+      </div>
+      <div class="container">
+        <div class="register-layout">
+          <div class="register-info">
+            <h2>Đăng Ký Ngay —<br><span>Buổi Đầu Miễn Phí!</span> 🎁</h2>
+            <p>Để lại thông tin, các cô sẽ liên hệ trong vòng 30 phút để tư vấn lộ trình phù hợp nhất cho con bạn.</p>
+            <div class="reg-benefits">
+              <div class="rb-item"><span>✅</span> Học thử buổi đầu hoàn toàn miễn phí</div>
+              <div class="rb-item"><span>✅</span> Kiểm tra năng lực &amp; lên lộ trình cá nhân</div>
+              <div class="rb-item"><span>✅</span> Không phí ẩn, không áp lực mua thêm</div>
+              <div class="rb-item"><span>✅</span> Lớp nhỏ – cô chú ý từng bé</div>
+            </div>
+          </div>
+          <div class="register-form-box">
+            <div class="rf-header">
+              <div class="rf-emoji">🚀</div>
+              <h3>Đăng Ký Học Thử Miễn Phí</h3>
+              <p>Điền thông tin bên dưới, cô sẽ gọi ngay!</p>
+            </div>
+            <form id="reg-form" onsubmit="handleSubmit(event)">
+              <div class="form-field">
+                <label>👤 Tên phụ huynh</label>
+                <input type="text" placeholder="Nguyễn Văn A" required>
+              </div>
+              <div class="form-field">
+                <label>📱 Số điện thoại</label>
+                <input type="tel" placeholder="09xx xxxx xx" required>
+              </div>
+              <div class="form-field">
+                <label>👶 Tên và tuổi con</label>
+                <input type="text" placeholder="Bé Bi, 7 tuổi – Lớp 1" required>
+              </div>
+              <div class="form-field">
+                <label>📚 Chương trình quan tâm</label>
+                <select required>
+                  <option value="">Chọn chương trình...</option>
+                  <option>🌱 Mầm Non – Khám Phá (4–6 tuổi)</option>
+                  <option>🚀 Tiểu Học – Phát Triển (Lớp 1–5)</option>
+                  <option>🏆 THCS – Chinh Phục (Lớp 6–9)</option>
+                </select>
+              </div>
+              <button type="submit" class="btn btn-submit">
+                🎁 Gửi Đăng Ký – Học Thử Miễn Phí!
+              </button>
+              <p class="form-note">📞 Cô sẽ gọi lại trong vòng 30 phút giờ hành chính</p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <a href="#" class="footer-logo">
+            <span class="footer-logo-bubble">🧠</span>
+            <span>An<b>Phát</b></span>
+          </a>
+          <p>Biến toán học thành niềm vui – xây dựng tương lai tươi sáng cho trẻ!</p>
+          <div class="socials">
+            <a href="#" aria-label="Facebook" title="Facebook">
+              <i data-lucide="facebook"></i>
+            </a>
+            <a href="#" aria-label="Instagram" title="Instagram">
+              <i data-lucide="instagram"></i>
+            </a>
+            <a href="#" aria-label="Youtube" title="Youtube">
+              <i data-lucide="youtube"></i>
+            </a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <h5>Khám Phá</h5>
+          <a href="#about">Về Chúng Tôi</a>
+          <a href="#teachers">Đội Ngũ Giáo Viên</a>
+          <a href="#programs">Chương Trình Học</a>
+          <a href="#testimonials">Phụ Huynh Nói Gì</a>
+        </div>
+        <div class="footer-contact">
+          <h5>Liên Hệ</h5>
+          <p>📍 123 Đường Toán Học, Quận 1, TP. HCM</p>
+          <p>📞 <a href="tel:19001234">1900 1234 56</a></p>
+          <p>✉️ <a href="mailto:lienhe@anphat.edu.vn">lienhe@anphat.edu.vn</a></p>
+          <p>🕐 T2–CN: 7:30 – 21:00</p>
+        </div>
+        <div class="footer-cta-col">
+          <h5>Bắt Đầu Ngay!</h5>
+          <p>Đừng để con bỏ lỡ cơ hội yêu thích Toán học từ sớm.</p>
+          <a href="#register" class="btn btn-footer-cta">🚀 Đăng Ký Học Thử</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 Trung Tâm Toán Tư Duy <strong>An Phát</strong> — Yêu trẻ, yêu nghề, yêu toán! ❤️</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script src="script.js"></script>
+</body>
+</html>
